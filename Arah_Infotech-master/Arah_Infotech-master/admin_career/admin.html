@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Job Management | Arah Infotech</title>
+
+  <!-- Favicons -->
+  <link href="../assets/img/logo1.png" rel="icon">
+
+  <!-- Vendor CSS Files (from your main site) -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Main Site CSS File -->
+  <link href="../assets/css/main.css" rel="stylesheet">
+
+  <!-- This Page's Custom CSS File -->
+  <link rel="stylesheet" href="admin_style.css">
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+      <a href="../index.html" class="logo d-flex align-items-center me-auto">
+        <img src="../assets/img/logo1.png" alt="logo">
+        <h1 class="sitename">Arah Infotech</h1>
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../services.html">Services</a></li>
+          <li><a href="../career.html">Careers</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <a href="#" id="logoutBtn" class="btn-getstarted">Logout</a>
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <main class="main">
+    <div class="admin-container container py-5">
+      
+      <!-- Add Job Form Section -->
+      <div class="card p-4 p-md-5 shadow-sm mb-5">
+        <h2 class="mb-4">Add New Job Opening</h2>
+<!-- This is the corrected line with novalidate -->
+<form id="jobForm" novalidate>          <div class="mb-3">
+            <label for="title" class="form-label">Job Title</label>
+            <input type="text" id="title" class="form-control" placeholder="e.g., Full Stack Developer" required>
+          </div>
+          <div class="mb-3">
+            <label for="experience" class="form-label">Experience</label>
+            <input type="text" id="experience" class="form-control" placeholder="e.g., 2-4 years" required>
+          </div>
+          <div class="mb-3">
+            <label for="skills" class="form-label">Skills (comma-separated)</label>
+            <input type="text" id="skills" class="form-control" placeholder="e.g., React, Node.js, Python" required>
+          </div>
+          <div class="mb-3">
+            <label for="job_description" class="form-label">Job Description</label>
+            <textarea id="job_description" class="form-control" rows="4" placeholder="Enter job responsibilities..." required></textarea>
+          </div>
+          <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+            <input type="text" id="location" class="form-control" placeholder="e.g., Hyderabad" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Add Job</button>
+        </form>
+      </div>
+
+      <!-- Current Jobs Section -->
+      <div class="card p-4 p-md-5 shadow-sm">
+        <h2 class="mb-4">Current Jobs</h2>
+        <p id="noJobsMessage" class="text-muted" style="display:none;">Currently, there are no jobs available.</p>
+        <ul id="jobList" class="list-unstyled">
+          <!-- Job items will be dynamically inserted here by admin.js -->
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Vendor JS Files -->
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  
+  
+  <!-- This Page's Custom JS File -->
+  <script src="admin.js"></script>
+</body>
+</html>
